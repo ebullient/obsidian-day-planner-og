@@ -46,7 +46,7 @@
     "vitest": "^5.0.5"
   },
   "dependencies": {
-    "chroma-js": "^3.1.2",
+    "chroma-js": "^3.3.0",
     "obsidian-daily-notes-interface": "^0.9.5"
   },
   "engines": {
